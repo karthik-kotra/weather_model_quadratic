@@ -1,1 +1,4 @@
-weather report output software engineering karthik 2023004218
+0.3
+-2.5
+26
+4
